@@ -19,6 +19,10 @@ domains:
     types: [A, AAAA]
   - name: gateway.icloud.com
     types: [A, AAAA]
+  - name: gsa.apple.com
+    types: [A, AAAA]
+  - name: amp-account.itunes.apple.com
+    types: [A, AAAA]
   - name: sglong.wechat.com
     types: [A]
   - name: sgshort.wechat.com
