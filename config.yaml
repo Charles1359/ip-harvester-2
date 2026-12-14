@@ -19,6 +19,8 @@ domains:
     types: [A, AAAA]
   - name: gateway.icloud.com
     types: [A, AAAA]
+  - name: setup.icloud.com
+    types: [A, AAAA]
   - name: gsa.apple.com
     types: [A, AAAA]
   - name: amp-account.itunes.apple.com
